@@ -19,15 +19,15 @@ I design and build software around real problems in my everyday life. My apps ar
 
 | Project | What it does | Platform |
 | --- | --- | --- |
-| [Kanak](https://github.com/sathwikcherott/kanak-app) | Expense entry, spending insights, and local backup/restore | Android |
+| [Continuity](https://github.com/sathwikcherott/Continuity) | Private local link for clipboard sync, transfers, notifications, and screen mirroring | Android + macOS |
+| [Kanak](https://github.com/sathwikcherott/kanak-app) | Offline-first expense entry, spending insights, and local backup/restore | Android |
 | [PattuBook](https://github.com/sathwikcherott/pattubook) | Personal loans, repayments, and outstanding balances | Android |
-| [Monevo](https://github.com/sathwikcherott/monevo) | Savings tiles, goals, milestones, and visual progress | Android |
-| [Fluxpulse](https://github.com/sathwikcherott/Fluxpulse) | Experimental live battery telemetry; history currently uses sample data | Android |
-| [PUFA Manager Hub](https://github.com/sathwikcherott/PUFA.Attendance.Manager) | Football academy attendance, fees, players, and reports; development concluded | Android |
-| [Continuity](https://github.com/sathwikcherott/Continuity) | A paired local link for transfers and phone integration | Android + macOS |
-| [Lantern](https://github.com/sathwikcherott/lantern) | Host and manage Minecraft Java servers | macOS |
+| [Monevo](https://github.com/sathwikcherott/monevo) | Savings tiles, goal presets, milestones, and visual progress | Android |
+| [Lantern](https://github.com/sathwikcherott/lantern) | Host and manage Minecraft Java Edition servers | macOS |
 | [Gramilk](https://github.com/sathwikcherott/Gramilk) | Inline AI proofreading with configurable providers | Desktop Chromium |
-| [Portfolio](https://github.com/sathwikcherott/sathwik-portfolio) | Selected work, process, and design background | Web |
+| [Fluxpulse](https://github.com/sathwikcherott/Fluxpulse) | Experimental live battery telemetry; history currently uses sample data | Android |
+| [PUFA Manager Hub](https://github.com/sathwikcherott/PUFA.Attendance.Manager) | Football academy attendance, fees, players, and PDF reports *(concluded)* | Android |
+| [Portfolio](https://sathwik.pages.dev/) | Selected work, process, and design background | Web |
 
 ### Tech & creative tools
 
@@ -39,15 +39,13 @@ I design and build software around real problems in my everyday life. My apps ar
 | Tooling & systems | Git · GitHub · Node.js · npm · Docker |
 | Design | UI/UX · Photoshop · Visual systems · Interaction and motion design |
 
-*Updated 9 December 2026. This lists technologies used across my projects, not a claim of equal expertise in every tool.*
-
-### GitHub, in numbers
+### Stack & release overview
 
 <p align="center">
-  <img src="./assets/repository-overview.svg" width="100%" alt="Repository overview dated 9 December 2026: twelve listed repositories, with storage sizes for nine non-bot projects" />
+  <img src="./assets/repository-overview.svg" width="100%" alt="Stack and language snapshot dated 10 December 2026: 8 public software projects and 15 shipped releases across Kotlin, Swift, and TypeScript." />
 </p>
 
-> Snapshot: **9 December 2026**. The connected account lists **12 public repositories**: nine non-bot projects shown above, this profile repository, and two WhatsApp bot repositories excluded from this review. Bars show GitHub-reported repository storage sizes (KiB), not language shares, commit counts, or productivity. A reported size of 0 can reflect delayed GitHub size reporting. For contributions, see my [GitHub activity](https://github.com/sathwikcherott?tab=overview).
+*Updated 10 December 2026. Lists technologies used across my projects, not a claim of equal expertise in every tool.*
 
 ---
 
