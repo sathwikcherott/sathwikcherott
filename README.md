@@ -42,7 +42,7 @@ I design and build software around real problems in my everyday life. My apps ar
 ### Stack & release overview
 
 <p align="center">
-  <img src="./assets/repository-overview.svg" width="100%" alt="Stack and language snapshot dated 10 December 2026: 8 public software projects and 15 shipped releases across Kotlin, Swift, and TypeScript." />
+  <img src="./assets/stack-overview.svg" width="100%" alt="Stack and language snapshot dated 10 December 2026: 8 public software projects and 15 shipped releases across Kotlin, Swift, and TypeScript." />
 </p>
 
 *Updated 10 December 2026. Lists technologies used across my projects, not a claim of equal expertise in every tool.*
