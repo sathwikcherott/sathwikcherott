@@ -14,17 +14,7 @@ I design and build software around real problems in my everyday life. My apps ar
 
 ---
 
-### Featured projects
-
-**[Kanak](https://github.com/sathwikcherott/kanak-app)** · My daily-driver personal finance app. Quick and voice expense entry, spending insights, category suggestions, and backup/restore.
-
-<a href="https://github.com/sathwikcherott/kanak-app"><img src="https://raw.githubusercontent.com/sathwikcherott/kanak-app/main/docs/media/kanak-readme-motion.gif" width="100%" alt="Kanak app demonstration, using illustrative sample data" /></a>
-
-**[PattuBook](https://github.com/sathwikcherott/pattubook)** · The personal lending ledger I open whenever I lend money. Track who owes what, log repayments, and keep records organized.
-
-<a href="https://github.com/sathwikcherott/pattubook"><img src="https://raw.githubusercontent.com/sathwikcherott/pattubook/main/docs/media/ledger-motion.gif" width="100%" alt="PattuBook lending balance animation, with sample figures" /></a>
-
-**Other repositories:** [Fluxpulse](https://github.com/sathwikcherott/Fluxpulse) · [Monevo](https://github.com/sathwikcherott/monevo) · [PUFA Attendance Manager](https://github.com/sathwikcherott/PUFA.Attendance.Manager)
+**Repositories:** [Fluxpulse](https://github.com/sathwikcherott/Fluxpulse) · [Monevo](https://github.com/sathwikcherott/monevo) · [PUFA Attendance Manager](https://github.com/sathwikcherott/PUFA.Attendance.Manager)
 
 ### Tech & creative tools
 
